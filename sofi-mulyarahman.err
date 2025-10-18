@@ -1,0 +1,2 @@
+2025-10-18T20:05:55.531063Z 0 [ERROR] [MY-010095] [Server] Failed to access directory for --secure-file-priv. Please make sure that directory exists and is accessible by MySQL Server. Supplied value : /var/lib/mysql-files
+2025-10-18T20:05:55.531173Z 0 [ERROR] [MY-010119] [Server] Aborting
